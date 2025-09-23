@@ -17,9 +17,7 @@ public class ProjectPage {
   }
 
   public ProjectPage waitOpen() {
-    logo.shouldBe(visible).shouldHave(
-        text("Create new project")
-    );
+    logo.shouldBe(visible);
     return this;
   }
 

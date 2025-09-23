@@ -27,5 +27,4 @@ public class LoginStep {
         .login(email, "");
     loginPage.checkErrorMessage("This field is required");
   }
-
 }
